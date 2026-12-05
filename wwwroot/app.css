@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+}
+
+header {
+    padding: 1rem;
+    background-color: #23395b;
+    color: white;
+    font-weight: bold;
+}
+
+.distribucion {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+}
+
+nav {
+    padding: 1rem;
+    background-color: #eef2f6;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem;
+    color: #23395b;
+}
+
+nav a:focus-visible {
+    outline: 2px solid #143b72;
+}
+
+main {
+    padding: 1rem;
+}
+
+@media (max-width: 35rem) {
+    .distribucion {
+        grid-template-columns: 1fr;
+    }
+}
