@@ -3,9 +3,34 @@
 
 <PageTitle>Tickets</PageTitle>
 
-<h1>Tickets</h1>
+<div class="titulo-pagina">
+    <h1>Tickets</h1>
+    <a class="boton" href="/tickets/nuevo">Nuevo ticket</a>
+</div>
 
-<ul>
-    <li>001 · Sin conexión</li>
-    <li>002 · Error al abrir el sistema</li>
-</ul>
+<div class="panel listado">
+    <table aria-label="Listado de tickets">
+        <thead>
+            <tr>
+                <th scope="col">Ticket</th>
+                <th scope="col">Estado</th>
+                <th scope="col">Acción</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Ticket ticket in TicketsDeEjemplo.Tickets)
+            {
+                <tr>
+                    <th scope="row">
+                        <span class="numero-ticket">#@ticket.Id.ToString("D3")</span>
+                        @ticket.Titulo
+                    </th>
+                    <td><span class="estado">@ticket.Estado</span></td>
+                    <td>
+                        <a href="@($"/tickets/{ticket.Id}")" aria-label="@($"Ver detalle de {ticket.Titulo}")">Ver detalle</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

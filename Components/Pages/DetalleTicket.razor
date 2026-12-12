@@ -1,0 +1,37 @@
+@page "/tickets/{Id:int}"
+
+<PageTitle>Detalle del ticket</PageTitle>
+
+<p class="volver"><a href="/tickets">← Volver al listado</a></p>
+<h1>Detalle del ticket</h1>
+
+@{
+    Ticket? ticket = TicketsDeEjemplo.BuscarPorId(Id);
+}
+
+@if (ticket is null)
+{
+    <p class="panel">No se encontró el ticket @Id.</p>
+}
+else
+{
+    <section class="panel">
+        <h2>@ticket.Titulo</h2>
+
+        <dl class="datos-ticket">
+            <div>
+                <dt>ID</dt>
+                <dd>@Id</dd>
+            </div>
+            <div>
+                <dt>Estado</dt>
+                <dd><span class="estado">@ticket.Estado</span></dd>
+            </div>
+        </dl>
+    </section>
+}
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+}

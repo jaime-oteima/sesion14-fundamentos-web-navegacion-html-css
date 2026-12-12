@@ -4,16 +4,26 @@
 
 <h1>Reportes</h1>
 
-<p>Datos de ejemplo</p>
+<p class="nota">Datos de ejemplo</p>
 
-<h2>Tickets por estado</h2>
-<ul>
-    <li>Abiertos: 1</li>
-    <li>En curso: 1</li>
-</ul>
-
-<h2>Tickets por responsable</h2>
-<ul>
-    <li>Técnico 1: 1</li>
-    <li>Sin asignar: 1</li>
-</ul>
+<div class="cuadricula-reportes">
+    <section class="panel resumen-reportes">
+        <h2>Total de tickets</h2>
+        <p class="total-tickets">2</p>
+        <a href="/tickets">Ver listado de tickets</a>
+    </section>
+    <section class="panel">
+        <h2>Tickets por estado</h2>
+        <dl class="conteos">
+            <div><dt>Abiertos</dt><dd>1</dd></div>
+            <div><dt>En curso</dt><dd>1</dd></div>
+        </dl>
+    </section>
+    <section class="panel">
+        <h2>Tickets por responsable</h2>
+        <dl class="conteos">
+            <div><dt>Técnico 1</dt><dd>1</dd></div>
+            <div><dt>Sin asignar</dt><dd>1</dd></div>
+        </dl>
+    </section>
+</div>
